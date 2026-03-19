@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UniqueInfra - Cinematic Real Estate</title>
+    <meta name="description"
+        content="Ultimate luxury real estate. Modern cinematic web experience for premium properties.">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Inter:wght@300;400;600;800&display=swap"
+        rel="stylesheet">
+    <script src="https://unpkg.com/lenis@1.1.20/dist/lenis.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+</head>
+
+<body>
+    <div id="loader" class="loader">
+        <div class="loader-content">
+            <h1 class="loader-text">UNIQUE<span>INFRA</span></h1>
+            <div class="loader-bar"></div>
+        </div>
+    </div>
+
+    <div class="custom-cursor"></div>
+    <div class="cursor-inner"></div>
+
+    <header>
+        <nav>
+            <div class="logo">UNIQUE<span>INFRA</span></div>
+            <div class="nav-links">
+                <a href="#about" class="nav-link">About</a>
+                <a href="#projects" class="nav-link">Properties</a>
+                <a href="#services" class="nav-link">Services</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </div>
+            <div class="cta-btn">Enquire Now</div>
+        </nav>
+    </header>
+
+    <main>
+        <section id="hero" class="hero-section">
+            <div class="hero-bg-overlay"></div>
+            <div class="hero-content">
+                <h2 class="sub-headline">REDESIGNING COMFORT</h2>
+                <h1 class="main-headline">ELEVATED LIVING <br> FOR THE ELITE</h1>
+                <p class="hero-para">Experience architectural brilliance where every brick tells a story of luxury,
+                    precision, and futuristic design.</p>
+                <div class="hero-cta-group">
+                    <button class="primary-btn">Explore Now</button>
+                    <button class="secondary-btn">Watch Film</button>
+                </div>
+            </div>
+
+            <div class="building-container">
+                <img src="assets/building.png" alt="Building Object" class="hero-building" id="heroBuilding">
+            </div>
+        </section>
+
+        <section id="about" class="about-section">
+            <div class="container">
+                <div class="about-content">
+                    <h3 class="section-tag">OVERVIEW</h3>
+                    <h2 class="section-title">Beyond Four Walls, <br> We Create Legacy.</h2>
+                    <p class="section-desc">UniqueInfra is not just about building spaces; it's about curating a
+                        lifestyle that reflects your ambition. Our designs are a blend of sustainable technology and
+                        timeless aesthetics.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="architecture" class="architecture-section">
+            <div class="container flex-row">
+                <div class="content-side">
+                    <h3 class="section-tag">ENGINEERING</h3>
+                    <h2 class="section-title">Structural <br> Excellence</h2>
+                    <p class="section-desc">We combine physics with art. Our structures are built to withstand time, nature, and the limits of imagination.</p>
+                </div>
+                <div class="landing-space" id="land-arch"></div>
+            </div>
+        </section>
+
+        <section id="sustainability" class="sustainability-section">
+            <div class="container flex-reverse">
+                <div class="content-side">
+                    <h3 class="section-tag">ECO-LIVING</h3>
+                    <h2 class="section-title">Sustainable <br> Future</h2>
+                    <p class="section-desc">Green rooftops, solar glass, and zero-waste infrastructure. Luxury that loves the planet as much as you do.</p>
+                </div>
+                <div class="landing-space" id="land-eco"></div>
+            </div>
+        </section>
+
+        <section id="projects" class="projects-section">
+            <div class="container">
+                <h3 class="section-tag center">OUR MASTERPIECES</h3>
+                <h2 class="section-title center">Selected Properties</h2>
+
+                <div class="project-grid">
+                    <div class="project-card" data-tilt>
+                        <div class="project-img-wrapper">
+                            <img src="assets/interior1.png" alt="Interior 1">
+                        </div>
+                        <div class="project-info">
+                            <h4>Azure Horizon</h4>
+                            <span>Malibu, California</span>
+                        </div>
+                    </div>
+                    <div class="project-card" data-tilt>
+                        <div class="project-img-wrapper">
+                            <img src="assets/interior2.png" alt="Interior 2">
+                        </div>
+                        <div class="project-info">
+                            <h4>The Zenith Penthouse</h4>
+                            <span>Dubai, UAE</span>
+                        </div>
+                    </div>
+                    <div class="project-card" data-tilt>
+                        <div class="project-img-wrapper">
+                            <img src="assets/interior3.png" alt="Interior 3">
+                        </div>
+                        <div class="project-info">
+                            <h4>Elysian Valley</h4>
+                            <span>Swiss Alps, Switzerland</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="smart-living" class="tech-section">
+            <div class="container flex-row">
+                <div class="content-side">
+                    <h3 class="section-tag">INNOVATION</h3>
+                    <h2 class="section-title">AI Powered <br> Smart Living</h2>
+                    <p class="section-desc">Experience the harmony of artificial intelligence and home living. Everything controlled with a simple gesture or thought.</p>
+                </div>
+                <div class="landing-space" id="land-tech"></div>
+            </div>
+        </section>
+
+        <section id="stats" class="stats-section">
+            <div class="container">
+                <div class="stats-grid">
+                    <div class="stat-item">
+                        <span class="stat-num" data-val="1250">0</span>
+                        <p class="stat-text">PROJECTS DELIVERED</p>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-num" data-val="150">0</span>
+                        <p class="stat-text">ARCHITECTURAL AWARDS</p>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-num" data-val="40">0</span>
+                        <p class="stat-text">GLOBAL CITIES</p>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-num" data-val="98">0</span>
+                        <p class="stat-text">% REPEAT CLIENTS</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="testimonials" class="testimonials-section">
+            <div class="container">
+                <h3 class="section-tag center">VOICES OF TRUST</h3>
+                <div class="testimonial-content">
+                    <p class="test-quote">"UniqueInfra didn't just build a house; they crafted a piece of art that breathes life. Their attention to detail and obsession with perfection is unmatched."</p>
+                    <div class="test-author">
+                        <h4>Alexander Vance</h4>
+                        <span>CEO, Global Ventures</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="services" class="services-section">
+            <div class="container">
+                <div class="services-wrapper">
+                    <div class="service-left">
+                        <h3 class="section-tag">SERVICES</h3>
+                        <h2 class="section-title">Unrivaled <br> Real Estate <br> Solutions</h2>
+                    </div>
+                    <div class="service-right">
+                        <div class="service-item">
+                            <span class="service-num">01</span>
+                            <h3>Architecture</h3>
+                            <p>Bespoke designs that challenge the norms of modern construction.</p>
+                        </div>
+                        <div class="service-item">
+                            <span class="service-num">02</span>
+                            <h3>Interior Design</h3>
+                            <p>Interiors crafted with artisanal precision and premium materials.</p>
+                        </div>
+                        <div class="service-item">
+                            <span class="service-num">03</span>
+                            <h3>Consultancy</h3>
+                            <p>Strategic property investments tailored for global high-net-worth individuals.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <footer id="contact" class="footer-premium">
+            <div class="footer-bg-text">UNIQUEINFRA</div>
+            <div class="container">
+                <div class="footer-top-row">
+                    <div class="footer-cta-box">
+                        <h3 class="section-tag">Newsletter</h3>
+                        <h2 class="footer-title">Stay in the Elite Circle.</h2>
+                        <div class="footer-input-group">
+                            <input type="email" placeholder="Enter your email">
+                            <button class="primary-btn">Join Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="divider"></div>
+
+                <div class="footer-main-grid">
+                    <div class="footer-info">
+                        <h2 class="logo">UNIQUE<span>INFRA</span></h2>
+                        <p class="footer-desc">Architecting the future of global luxury. From sky-high penthouses to eco-integrated valleys, we redefine living.</p>
+                        <div class="footer-social-pill">
+                            <a href="#" class="social-icon">Instagram</a>
+                            <a href="#" class="social-icon">X (Twitter)</a>
+                            <a href="#" class="social-icon">LinkedIn</a>
+                        </div>
+                    </div>
+                    <div class="footer-nav-col">
+                        <h4>Navigation</h4>
+                        <ul>
+                            <li><a href="#hero">The Vision</a></li>
+                            <li><a href="#architecture">Architecture</a></li>
+                            <li><a href="#projects">Properties</a></li>
+                            <li><a href="#services">Services</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-nav-col">
+                        <h4>Legal</h4>
+                        <ul>
+                            <li><a href="#">Privacy Policy</a></li>
+                            <li><a href="#">Terms of Service</a></li>
+                            <li><a href="#">Security</a></li>
+                            <li><a href="#">Cookies</a></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="footer-bottom-bar">
+                    <div class="copyright">&copy; 2024 UNIQUEINFRA. ALL RIGHTS RESERVED.</div>
+                    <div class="designer">MADE BY PASSION.</div>
+                </div>
+            </div>
+        </footer>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
